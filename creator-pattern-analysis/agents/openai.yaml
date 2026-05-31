@@ -1,0 +1,7 @@
+interface:
+  display_name: "Creator Pattern Analysis"
+  short_description: "Analyze creators and extract ethical content formulas."
+  default_prompt: "Use $creator-pattern-analysis to analyze this creator's content patterns and turn them into ethical, reusable formulas."
+
+policy:
+  allow_implicit_invocation: true
